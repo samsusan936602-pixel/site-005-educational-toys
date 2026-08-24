@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vinhtrade.com/sitemap.xml
