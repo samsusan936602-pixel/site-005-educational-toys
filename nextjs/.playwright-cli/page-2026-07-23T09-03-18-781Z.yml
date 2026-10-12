@@ -1,0 +1,142 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f1e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f1e4]:
+    - generic [ref=f1e6]:
+      - link "Sprout" [ref=f1e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e8]:
+        - link "STEM" [ref=f1e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=f1e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=f1e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=f1e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=f1e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=f1e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=f1e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=f1e17]
+  - main [ref=f1e21]:
+    - generic [ref=f1e22]:
+      - generic [ref=f1e23]:
+        - paragraph [ref=f1e24]: Customer care
+        - heading "Product Safety & Recalls" [level=1] [ref=f1e25]
+        - paragraph [ref=f1e26]: Toy safety depends on choosing the right product, following the supplied warnings, inspecting it over time, and acting promptly if a defect or recall is identified.
+        - paragraph [ref=f1e27]: "Last updated: July 23, 2026"
+      - generic [ref=f1e28]:
+        - navigation "Policies" [ref=f1e29]:
+          - paragraph [ref=f1e30]: Policy directory
+          - list [ref=f1e31]:
+            - listitem [ref=f1e32]:
+              - link "Shipping" [ref=f1e33] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f1e34]:
+              - link "Returns & Refunds" [ref=f1e35] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f1e36]:
+              - link "Product Safety & Recalls" [ref=f1e37] [cursor=pointer]:
+                - /url: /product-safety
+            - listitem [ref=f1e38]:
+              - link "Privacy Policy" [ref=f1e39] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f1e40]:
+              - link "Terms of Service" [ref=f1e41] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f1e42]:
+              - link "Accessibility" [ref=f1e43] [cursor=pointer]:
+                - /url: /accessibility
+        - article [ref=f1e44]:
+          - generic [ref=f1e45]:
+            - heading "1. Choose for the child and the setting" [level=2] [ref=f1e46]
+            - paragraph [ref=f1e47]: Review the product age guidance, skills required, parts, materials, and intended type of play before purchase. Age guidance is a safety consideration as well as a developmental guide. Consider younger children and pets who may have access to the same play area.
+          - generic [ref=f1e48]:
+            - heading "2. Packaging and instructions control" [level=2] [ref=f1e49]
+            - paragraph [ref=f1e50]: Read and retain the warnings, labels, assembly instructions, care instructions, and manufacturer information supplied with the product. Those materials contain product-specific guidance and take priority if general storefront text differs from the delivered item.
+            - paragraph [ref=f1e51]: Product statements shown on Sprout are not a substitute for the manufacturer or importer's certificates, test records, warnings, or legal responsibilities. The absence of a compliance statement on a product page is not a certification of compliance or noncompliance.
+          - generic [ref=f1e52]:
+            - heading "3. Supervision and safe use" [level=2] [ref=f1e53]
+            - list [ref=f1e54]:
+              - listitem [ref=f1e55]: Provide adult assembly or supervision when instructions require it.
+              - listitem [ref=f1e56]: Keep small parts, magnets, batteries, cords, and project materials away from children who cannot use them safely.
+              - listitem [ref=f1e57]: Use the product only for its intended purpose and in an appropriate play area.
+              - listitem [ref=f1e58]: Follow all protective-equipment, cleaning, storage, and disposal instructions supplied with the item.
+          - generic [ref=f1e59]:
+            - heading "4. Inspect before and during use" [level=2] [ref=f1e60]
+            - paragraph [ref=f1e61]: Check the product at first use and periodically afterward. Stop use if a part is loose, cracked, torn, overheated, leaking, swollen, missing, or otherwise damaged, or if a warning label can no longer be read. Keep separated pieces away from children until the product can be assessed.
+          - generic [ref=f1e62]:
+            - heading "5. Recalls" [level=2] [ref=f1e63]
+            - paragraph [ref=f1e64]:
+              - text: Stop using a product immediately if it is subject to a recall and follow the remedy stated in the recall notice. U.S. consumers can search the official
+              - link "CPSC recalls database" [ref=f1e65] [cursor=pointer]:
+                - /url: https://www.cpsc.gov/Recalls
+              - text: . Recall notices may identify the product by model, date code, batch, packaging, importer, or other markings.
+            - paragraph [ref=f1e66]: Do not sell, donate, or give away a recalled product. Keep it separated from children while following the recall remedy.
+          - generic [ref=f1e67]:
+            - heading "6. Reporting an incident or possible hazard" [level=2] [ref=f1e68]
+            - paragraph [ref=f1e69]: Preserve the product, packaging, order reference, model or lot markings, instructions, and clear photographs. Record what happened, when it happened, the child's age range, and whether medical attention or property damage was involved, without publishing the child's personal information.
+            - paragraph [ref=f1e70]:
+              - text: A product incident can also be reported through the U.S. Consumer Product Safety Commission at
+              - link "SaferProducts.gov" [ref=f1e71] [cursor=pointer]:
+                - /url: https://www.saferproducts.gov/
+              - text: . For an urgent medical situation, contact local emergency services or a qualified medical professional.
+  - contentinfo [ref=f1e72]:
+    - generic [ref=f1e74]:
+      - generic [ref=f1e75]:
+        - link "Sprout" [ref=f1e76] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f1e77]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f1e78]:
+        - heading "Shop" [level=4] [ref=f1e79]
+        - list [ref=f1e80]:
+          - listitem [ref=f1e81]:
+            - link "All Products" [ref=f1e82] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f1e83]:
+            - link "STEM & Science" [ref=f1e84] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f1e85]:
+            - link "Puzzles & Logic" [ref=f1e86] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f1e87]:
+        - heading "Support" [level=4] [ref=f1e88]
+        - list [ref=f1e89]:
+          - listitem [ref=f1e90]:
+            - link "About Sprout" [ref=f1e91] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f1e92]:
+            - link "Shipping" [ref=f1e93] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=f1e94]:
+            - link "Returns & Refunds" [ref=f1e95] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=f1e96]:
+            - link "Product Safety & Recalls" [ref=f1e97] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=f1e98]:
+        - heading "Legal" [level=4] [ref=f1e99]
+        - list [ref=f1e100]:
+          - listitem [ref=f1e101]:
+            - link "Privacy Policy" [ref=f1e102] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f1e103]:
+            - link "Terms of Service" [ref=f1e104] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f1e105]:
+            - link "Accessibility" [ref=f1e106] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=f1e109]:
+      - paragraph [ref=f1e110]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f1e111]:
+        - generic [ref=f1e112]: Visa
+        - generic [ref=f1e113]: Mastercard
+        - generic [ref=f1e114]: Amex
+        - generic [ref=f1e115]: PayPal
+        - generic [ref=f1e116]: Apple Pay
+  - alert [ref=f1e117]

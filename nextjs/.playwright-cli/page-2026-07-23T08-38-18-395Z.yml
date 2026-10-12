@@ -1,0 +1,103 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "Sprout" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e8]:
+        - link "STEM" [ref=e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - button [ref=e476]
+  - main [ref=e21]:
+    - generic [ref=e478]:
+      - generic [ref=e479]:
+        - paragraph [ref=e483]: Thank you
+        - heading "Order confirmed" [level=1] [ref=e484]
+      - generic [ref=e485]:
+        - generic [ref=e486]:
+          - paragraph [ref=e487]: Order reference
+          - paragraph [ref=e488]: SP-20260723-98C276
+        - generic [ref=e489]:
+          - generic [ref=e490]:
+            - term [ref=e491]: Items
+            - definition [ref=e492]: "1"
+          - generic [ref=e493]:
+            - term [ref=e494]: Subtotal
+            - definition [ref=e495]: $12.99
+          - generic [ref=e496]:
+            - term [ref=e497]: Shipping
+            - definition [ref=e498]: $7.95
+          - generic [ref=e499]:
+            - term [ref=e500]: Total
+            - definition [ref=e501]: $20.94
+        - generic [ref=e502]:
+          - link "Continue shopping" [ref=e503] [cursor=pointer]:
+            - /url: /shop
+          - link "Return home" [ref=e504] [cursor=pointer]:
+            - /url: /
+  - contentinfo [ref=e332]:
+    - generic [ref=e334]:
+      - generic [ref=e335]:
+        - link "Sprout" [ref=e336] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e337]: Hands-on learning toys, organized by how children play.
+      - generic [ref=e338]:
+        - heading "Shop" [level=4] [ref=e339]
+        - list [ref=e340]:
+          - listitem [ref=e341]:
+            - link "All Products" [ref=e342] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=e343]:
+            - link "STEM & Science" [ref=e344] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=e345]:
+            - link "Puzzles & Logic" [ref=e346] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=e347]:
+        - heading "Support" [level=4] [ref=e348]
+        - list [ref=e349]:
+          - listitem [ref=e350]:
+            - link "About Sprout" [ref=e351] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e352]:
+            - link "Shipping" [ref=e353] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e354]:
+            - link "Returns" [ref=e355] [cursor=pointer]:
+              - /url: /returns
+      - generic [ref=e356]:
+        - heading "Legal" [level=4] [ref=e357]
+        - list [ref=e358]:
+          - listitem [ref=e359]:
+            - link "Privacy Policy" [ref=e360] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=e361]:
+            - link "Refund Policy" [ref=e362] [cursor=pointer]:
+              - /url: /refund
+          - listitem [ref=e363]:
+            - link "Terms of Service" [ref=e364] [cursor=pointer]:
+              - /url: /terms
+    - generic [ref=e367]:
+      - paragraph [ref=e368]: © 2026 Sprout. All rights reserved.
+      - generic [ref=e369]:
+        - generic [ref=e370]: Visa
+        - generic [ref=e371]: Mastercard
+        - generic [ref=e372]: Amex
+        - generic [ref=e373]: PayPal
+        - generic [ref=e374]: Apple Pay
+  - alert [ref=e375]

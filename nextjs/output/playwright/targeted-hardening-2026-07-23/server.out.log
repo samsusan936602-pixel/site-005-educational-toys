@@ -1,0 +1,10 @@
+
+> sprout-educational-toys@1.0.0 start
+> next start -p 3013
+
+   ▲ Next.js 15.5.21
+   - Local:        http://localhost:3013
+   - Network:      http://172.19.192.1:3013
+
+ ✓ Starting...
+ ✓ Ready in 1924ms

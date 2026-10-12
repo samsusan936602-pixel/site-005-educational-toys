@@ -1,0 +1,127 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "Sprout" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e8]:
+        - link "STEM" [ref=e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=e17]
+  - main [ref=e21]:
+    - generic [ref=e2352]:
+      - navigation [ref=e2353]:
+        - link "Home" [ref=e2354] [cursor=pointer]:
+          - /url: /
+        - text: /
+        - link "Shop" [ref=e2355] [cursor=pointer]:
+          - /url: /shop
+        - text: /Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur
+      - generic [ref=e2356]:
+        - generic [ref=e2357]:
+          - generic [ref=e2358]:
+            - button "View product image 1" [ref=e2359]
+            - button "View product image 2" [ref=e2360]
+            - button "View product image 3" [ref=e2361]
+            - button "View product image 4" [ref=e2362]
+            - button "View product image 5" [ref=e2363]
+          - generic [ref=e2364]:
+            - img "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [ref=e2365]
+            - generic [ref=e2366]: 1 / 5
+        - generic [ref=e2368]:
+          - heading "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [level=1] [ref=e2369]
+          - generic [ref=e2370]: $12.99
+          - paragraph [ref=e2371]: Melissa &amp; Doug Sticker WOW!™ is a whole new way to play with stickers! Let the adorable, collectible Olive the Dinosaur stamp, stamp, stamp its way through 24 pages of fun-filled, prehistoric-them
+          - generic [ref=e2372]:
+            - generic [ref=e2373]:
+              - button "-" [ref=e2374]
+              - generic [ref=e2375]: "1"
+              - button "+" [ref=e2376]
+            - button "Add to Cart" [ref=e2377]
+          - generic [ref=e2378]:
+            - generic [ref=e2379]:
+              - generic [ref=e2380]: ✓
+              - generic [ref=e2381]: Free shipping on orders over $50
+            - generic [ref=e2382]:
+              - generic [ref=e2383]: ✓
+              - generic [ref=e2384]: Availability verified when you place your order
+            - generic [ref=e2385]:
+              - generic [ref=e2386]: ✓
+              - generic [ref=e2387]: 30-day returns for eligible unused items
+      - generic [ref=e2388]:
+        - heading "Product Details" [level=2] [ref=e2391]
+        - generic [ref=e2393]:
+          - heading "Listing Information" [level=2] [ref=e2394]
+          - generic [ref=e2395]:
+            - paragraph [ref=e2396]: Product imagery and specifications are taken from the published product listing.
+            - paragraph [ref=e2397]: Option availability and catalog pricing are checked again when the order is placed.
+            - paragraph [ref=e2398]: Review the age guidance, materials, included pieces, and selected option before adding the item to your cart.
+  - contentinfo [ref=e332]:
+    - generic [ref=e334]:
+      - generic [ref=e335]:
+        - link "Sprout" [ref=e336] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e337]: Hands-on learning toys, organized by how children play.
+      - generic [ref=e338]:
+        - heading "Shop" [level=4] [ref=e339]
+        - list [ref=e340]:
+          - listitem [ref=e341]:
+            - link "All Products" [ref=e342] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=e343]:
+            - link "STEM & Science" [ref=e344] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=e345]:
+            - link "Puzzles & Logic" [ref=e346] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=e347]:
+        - heading "Support" [level=4] [ref=e348]
+        - list [ref=e349]:
+          - listitem [ref=e350]:
+            - link "About Sprout" [ref=e351] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e352]:
+            - link "Shipping" [ref=e353] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=e354]:
+            - link "Returns & Refunds" [ref=e355] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=e356]:
+            - link "Product Safety & Recalls" [ref=e357] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=e358]:
+        - heading "Legal" [level=4] [ref=e359]
+        - list [ref=e360]:
+          - listitem [ref=e361]:
+            - link "Privacy Policy" [ref=e362] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=e363]:
+            - link "Terms of Service" [ref=e364] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e365]:
+            - link "Accessibility" [ref=e366] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=e369]:
+      - paragraph [ref=e370]: © 2026 Sprout. All rights reserved.
+      - generic [ref=e371]:
+        - generic [ref=e372]: Visa
+        - generic [ref=e373]: Mastercard
+        - generic [ref=e374]: Amex
+        - generic [ref=e375]: PayPal
+        - generic [ref=e376]: Apple Pay
+  - alert [ref=e377]

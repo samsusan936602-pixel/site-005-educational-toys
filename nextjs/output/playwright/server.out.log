@@ -1,0 +1,10 @@
+
+> {{SITE_NAME}}@1.0.0 start
+> next start -p 3105
+
+   ▲ Next.js 15.5.20
+   - Local:        http://localhost:3105
+   - Network:      http://172.19.192.1:3105
+
+ ✓ Starting...
+ ✓ Ready in 1238ms

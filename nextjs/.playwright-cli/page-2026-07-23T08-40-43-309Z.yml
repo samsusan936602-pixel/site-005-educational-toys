@@ -1,0 +1,121 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f3e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f3e4]:
+    - generic [ref=f3e6]:
+      - button [ref=f3e7]
+      - link "Sprout" [ref=f3e9] [cursor=pointer]:
+        - /url: /
+      - button "1" [ref=f3e369]
+  - main [ref=f3e15]:
+    - generic [ref=f3e405]:
+      - link "Return to cart" [ref=f3e406] [cursor=pointer]:
+        - /url: /cart
+      - generic [ref=f3e409]:
+        - paragraph [ref=f3e410]: Checkout
+        - heading "Where should we send it?" [level=1] [ref=f3e411]
+        - paragraph [ref=f3e412]: Enter your contact and delivery details, then review your order.
+      - generic [ref=f3e413]:
+        - region [ref=f3e414]:
+          - generic [ref=f3e415]:
+            - heading "Contact & delivery" [level=2] [ref=f3e416]
+            - generic [ref=f3e417]: All fields required
+          - generic [ref=f3e418]:
+            - generic [ref=f3e419]:
+              - generic [ref=f3e420]: Email address
+              - textbox "Email address" [ref=f3e421]
+            - generic [ref=f3e422]:
+              - generic [ref=f3e423]: First name
+              - textbox "First name" [ref=f3e424]
+            - generic [ref=f3e425]:
+              - generic [ref=f3e426]: Last name
+              - textbox "Last name" [ref=f3e427]
+            - generic [ref=f3e428]:
+              - generic [ref=f3e429]: Street address
+              - textbox "Street address" [ref=f3e430]
+            - generic [ref=f3e431]:
+              - generic [ref=f3e432]: City
+              - textbox "City" [ref=f3e433]
+            - generic [ref=f3e434]:
+              - generic [ref=f3e435]: State
+              - textbox "State" [ref=f3e436]
+            - generic [ref=f3e437]:
+              - generic [ref=f3e438]: ZIP code
+              - textbox "ZIP code" [ref=f3e439]
+            - generic [ref=f3e440]:
+              - generic [ref=f3e441]: Country
+              - combobox "Country" [ref=f3e442]:
+                - option "United States" [selected]
+        - complementary [ref=f3e443]:
+          - heading "Order summary" [level=2] [ref=f3e444]
+          - generic [ref=f3e446]:
+            - generic [ref=f3e447]: "1"
+            - generic [ref=f3e449]:
+              - paragraph [ref=f3e450]: Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur
+              - paragraph [ref=f3e451]: Default Title
+            - generic [ref=f3e452]: $12.99
+          - generic [ref=f3e453]:
+            - generic [ref=f3e454]:
+              - term [ref=f3e455]: Subtotal
+              - definition [ref=f3e456]: $12.99
+            - generic [ref=f3e457]:
+              - term [ref=f3e458]: Shipping
+              - definition [ref=f3e459]: $7.95
+            - generic [ref=f3e460]:
+              - term [ref=f3e461]: Total
+              - definition [ref=f3e462]: $20.94
+          - button "Place order" [ref=f3e463]
+          - paragraph [ref=f3e468]: Your order total is verified against current catalog pricing.
+  - contentinfo [ref=f3e265]:
+    - generic [ref=f3e267]:
+      - generic [ref=f3e268]:
+        - link "Sprout" [ref=f3e269] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f3e270]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f3e271]:
+        - heading "Shop" [level=4] [ref=f3e272]
+        - list [ref=f3e273]:
+          - listitem [ref=f3e274]:
+            - link "All Products" [ref=f3e275] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f3e276]:
+            - link "STEM & Science" [ref=f3e277] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f3e278]:
+            - link "Puzzles & Logic" [ref=f3e279] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f3e280]:
+        - heading "Support" [level=4] [ref=f3e281]
+        - list [ref=f3e282]:
+          - listitem [ref=f3e283]:
+            - link "About Sprout" [ref=f3e284] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f3e285]:
+            - link "Shipping" [ref=f3e286] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f3e287]:
+            - link "Returns" [ref=f3e288] [cursor=pointer]:
+              - /url: /returns
+      - generic [ref=f3e289]:
+        - heading "Legal" [level=4] [ref=f3e290]
+        - list [ref=f3e291]:
+          - listitem [ref=f3e292]:
+            - link "Privacy Policy" [ref=f3e293] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f3e294]:
+            - link "Refund Policy" [ref=f3e295] [cursor=pointer]:
+              - /url: /refund
+          - listitem [ref=f3e296]:
+            - link "Terms of Service" [ref=f3e297] [cursor=pointer]:
+              - /url: /terms
+    - generic [ref=f3e300]:
+      - paragraph [ref=f3e301]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f3e302]:
+        - generic [ref=f3e303]: Visa
+        - generic [ref=f3e304]: Mastercard
+        - generic [ref=f3e305]: Amex
+        - generic [ref=f3e306]: PayPal
+        - generic [ref=f3e307]: Apple Pay
+  - alert [ref=f3e308]

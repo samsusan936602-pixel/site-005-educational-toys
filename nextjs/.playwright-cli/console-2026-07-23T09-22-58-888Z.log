@@ -1,0 +1,2 @@
+[     408ms] TypeError: Cannot read properties of null (reading 'variants')
+    at http://127.0.0.1:3001/_next/static/chunks/app/product/%5Bid%5D/page-cdc755fc70e53e3a.js:1:4076

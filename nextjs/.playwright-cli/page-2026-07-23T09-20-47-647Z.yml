@@ -1,0 +1,140 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f3e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f3e4]:
+    - generic [ref=f3e6]:
+      - button "Open navigation" [ref=f3e7]
+      - link "Sprout" [ref=f3e9] [cursor=pointer]:
+        - /url: /
+      - button "Open cart, 0 items" [ref=f3e11]
+  - main [ref=f3e15]:
+    - generic [ref=f3e16]:
+      - generic [ref=f3e17]:
+        - paragraph [ref=f3e18]: Customer care
+        - heading "Returns & Refunds" [level=1] [ref=f3e19]
+        - paragraph [ref=f3e20]: Eligible unused items can be returned within 30 days of delivery. This page explains the complete process and the costs that may apply.
+        - paragraph [ref=f3e21]: "Last updated: July 23, 2026"
+      - generic [ref=f3e22]:
+        - navigation "Policies" [ref=f3e23]:
+          - paragraph [ref=f3e24]: Policy directory
+          - list [ref=f3e25]:
+            - listitem [ref=f3e26]:
+              - link "Shipping" [ref=f3e27] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f3e28]:
+              - link "Returns & Refunds" [ref=f3e29] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f3e30]:
+              - link "Product Safety & Recalls" [ref=f3e31] [cursor=pointer]:
+                - /url: /product-safety
+            - listitem [ref=f3e32]:
+              - link "Privacy Policy" [ref=f3e33] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f3e34]:
+              - link "Terms of Service" [ref=f3e35] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f3e36]:
+              - link "Accessibility" [ref=f3e37] [cursor=pointer]:
+                - /url: /accessibility
+        - article [ref=f3e38]:
+          - generic [ref=f3e39]:
+            - strong [ref=f3e40]: "At a glance:"
+            - text: 30-day return window, no restocking fee on eligible returns, and approved refunds issued to the original payment method.
+          - generic [ref=f3e41]:
+            - heading "1. Return window" [level=2] [ref=f3e42]
+            - paragraph [ref=f3e43]: A return request must be made within 30 days after delivery. Keep the order reference and delivery record so the purchase and return window can be verified.
+          - generic [ref=f3e44]:
+            - heading "2. Standard return eligibility" [level=2] [ref=f3e45]
+            - paragraph [ref=f3e46]: "For a standard change-of-mind return, the item must be:"
+            - list [ref=f3e47]:
+              - listitem [ref=f3e48]: unused, unaltered, and free from customer-caused damage;
+              - listitem [ref=f3e49]: complete with all parts, accessories, instructions, and supplied materials;
+              - listitem [ref=f3e50]: in its original packaging when reasonably possible; and
+              - listitem [ref=f3e51]: identifiable from the order reference and product details.
+            - paragraph [ref=f3e52]: Opening outer delivery packaging only to inspect the item does not by itself make an otherwise eligible item used.
+          - generic [ref=f3e53]:
+            - heading "3. Items that are not eligible" [level=2] [ref=f3e54]
+            - paragraph [ref=f3e55]: A standard change-of-mind return is not available for used, altered, incomplete, or customer-damaged items; personalized items; items clearly marked final sale before purchase; or opened consumable materials that cannot be safely resold. These exclusions do not apply when a non-waivable legal remedy is available for a defective, damaged, or misdescribed item.
+          - generic [ref=f3e56]:
+            - heading "4. Starting a return" [level=2] [ref=f3e57]
+            - paragraph [ref=f3e58]: Do not send a return to an address found on product packaging or an unrelated website. A return authorization and the designated return destination must be issued before the item is shipped.
+            - paragraph [ref=f3e59]: "A return request should include:"
+            - list [ref=f3e60]:
+              - listitem [ref=f3e61]: the order reference and purchaser email address;
+              - listitem [ref=f3e62]: the product, selected option, quantity, and delivery date;
+              - listitem [ref=f3e63]: the reason for return; and
+              - listitem [ref=f3e64]: clear photos of the item, shipping label, and packaging when the delivery was damaged or incorrect.
+            - paragraph [ref=f3e65]: Remove unrelated personal information from photographs and never include payment credentials.
+          - generic [ref=f3e66]:
+            - heading "5. Return shipping and original delivery charges" [level=2] [ref=f3e67]
+            - paragraph [ref=f3e68]: For an eligible change-of-mind return, the customer is responsible for return shipping and the original standard delivery charge is not refundable. Use a trackable service and retain the receipt until the return is completed.
+            - paragraph [ref=f3e69]: When an item arrives damaged, defective, or different from what was ordered, reasonable authorized return shipping is covered and the applicable original delivery charge is refunded. Do not purchase return postage for that type of claim until instructions are issued.
+            - paragraph [ref=f3e70]: The restocking fee for an eligible return is none.
+          - generic [ref=f3e71]:
+            - heading "6. Inspection and refunds" [level=2] [ref=f3e72]
+            - paragraph [ref=f3e73]: A returned item is inspected for identity, timing, condition, and completeness. After a return is approved, the refund is issued to the original payment method within 10 business days. Banks and payment providers may need additional time to post the credit.
+            - paragraph [ref=f3e74]: If an item does not meet the stated conditions, the refund can be reduced or declined to the extent permitted by law. The reason will be provided with the assessment.
+          - generic [ref=f3e75]:
+            - heading "7. Exchanges" [level=2] [ref=f3e76]
+            - paragraph [ref=f3e77]: Direct exchanges are not guaranteed. The clearest way to obtain a different product or option is to complete an eligible return and place a separate order, subject to current price and availability.
+          - generic [ref=f3e78]:
+            - heading "8. Order changes and cancellations" [level=2] [ref=f3e79]
+            - paragraph [ref=f3e80]: Order changes and cancellations are not guaranteed after submission. If an order has already entered fulfillment or shipped, the eligible item must follow this return process. If an order is canceled before shipment, amounts collected for the canceled items and their associated shipping charges are refunded.
+          - generic [ref=f3e81]:
+            - heading "9. Consumer rights" [level=2] [ref=f3e82]
+            - paragraph [ref=f3e83]: This policy is in addition to rights and remedies that cannot be excluded under applicable consumer law. Where those rights provide a more favorable remedy, they take priority over the standard change-of-mind rules above.
+  - contentinfo [ref=f3e84]:
+    - generic [ref=f3e86]:
+      - generic [ref=f3e87]:
+        - link "Sprout" [ref=f3e88] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f3e89]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f3e90]:
+        - heading "Shop" [level=4] [ref=f3e91]
+        - list [ref=f3e92]:
+          - listitem [ref=f3e93]:
+            - link "All Products" [ref=f3e94] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f3e95]:
+            - link "STEM & Science" [ref=f3e96] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f3e97]:
+            - link "Puzzles & Logic" [ref=f3e98] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f3e99]:
+        - heading "Support" [level=4] [ref=f3e100]
+        - list [ref=f3e101]:
+          - listitem [ref=f3e102]:
+            - link "About Sprout" [ref=f3e103] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f3e104]:
+            - link "Shipping" [ref=f3e105] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=f3e106]:
+            - link "Returns & Refunds" [ref=f3e107] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=f3e108]:
+            - link "Product Safety & Recalls" [ref=f3e109] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=f3e110]:
+        - heading "Legal" [level=4] [ref=f3e111]
+        - list [ref=f3e112]:
+          - listitem [ref=f3e113]:
+            - link "Privacy Policy" [ref=f3e114] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f3e115]:
+            - link "Terms of Service" [ref=f3e116] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f3e117]:
+            - link "Accessibility" [ref=f3e118] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=f3e121]:
+      - paragraph [ref=f3e122]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f3e123]:
+        - generic [ref=f3e124]: Visa
+        - generic [ref=f3e125]: Mastercard
+        - generic [ref=f3e126]: Amex
+        - generic [ref=f3e127]: PayPal
+        - generic [ref=f3e128]: Apple Pay

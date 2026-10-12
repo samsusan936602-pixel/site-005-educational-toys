@@ -1,0 +1,277 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f1e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f1e4]:
+    - generic [ref=f1e6]:
+      - button "Open navigation" [ref=f1e7]
+      - link "Sprout" [ref=f1e9] [cursor=pointer]:
+        - /url: /
+      - button "Open cart, 1 item" [ref=f1e369]:
+        - generic [ref=f1e370]: "1"
+  - main [ref=f1e15]:
+    - generic [ref=f1e16]:
+      - img "Children playing with educational toys" [ref=f1e18]
+      - generic [ref=f1e22]:
+        - paragraph [ref=f1e23]: HANDS-ON PLAY · CURIOUS MINDS
+        - heading "Growing curious minds" [level=1] [ref=f1e24]:
+          - generic [ref=f1e25]: Growing
+          - generic [ref=f1e26]: curious minds
+        - paragraph [ref=f1e27]: Explore building sets, puzzles, art materials, language activities, and sensory toys selected for active, hands-on play.
+        - generic [ref=f1e28]:
+          - link "Shop Toys" [ref=f1e29] [cursor=pointer]:
+            - /url: /shop
+          - link "Our Approach" [ref=f1e32] [cursor=pointer]:
+            - /url: /about
+    - generic [ref=f1e33]:
+      - heading "Browse by category" [level=2] [ref=f1e37]
+      - generic [ref=f1e38]:
+        - link [ref=f1e39] [cursor=pointer]:
+          - /url: /shop?cat=stem
+          - generic [ref=f1e41]:
+            - img "STEM & Science" [ref=f1e42]
+            - generic [ref=f1e44]:
+              - heading "STEM & Science" [level=3] [ref=f1e47]
+              - paragraph [ref=f1e48]: Hands-on experiments
+        - link [ref=f1e49] [cursor=pointer]:
+          - /url: /shop?cat=building
+          - generic [ref=f1e51]:
+            - img "Building" [ref=f1e52]
+            - generic [ref=f1e54]:
+              - heading "Building" [level=3] [ref=f1e58]
+              - paragraph [ref=f1e59]: Blocks & construction
+        - link [ref=f1e60] [cursor=pointer]:
+          - /url: /shop?cat=arts
+          - generic [ref=f1e62]:
+            - img "Arts & Crafts" [ref=f1e63]
+            - generic [ref=f1e65]:
+              - heading "Arts & Crafts" [level=3] [ref=f1e72]
+              - paragraph [ref=f1e73]: Creative making
+        - link [ref=f1e74] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+          - generic [ref=f1e76]:
+            - img "Puzzles" [ref=f1e77]
+            - generic [ref=f1e79]:
+              - heading "Puzzles" [level=3] [ref=f1e82]
+              - paragraph [ref=f1e83]: Logic & problem-solving
+        - link [ref=f1e84] [cursor=pointer]:
+          - /url: /shop?cat=reading
+          - generic [ref=f1e86]:
+            - img "Reading" [ref=f1e87]
+            - generic [ref=f1e89]:
+              - heading "Reading" [level=3] [ref=f1e92]
+              - paragraph [ref=f1e93]: Letters & language
+        - link [ref=f1e94] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+          - generic [ref=f1e96]:
+            - img "Sensory" [ref=f1e97]
+            - generic [ref=f1e99]:
+              - heading "Sensory" [level=3] [ref=f1e103]
+              - paragraph [ref=f1e104]: Motor skills
+    - generic [ref=f1e105]:
+      - img "Children learning together" [ref=f1e107]
+      - generic [ref=f1e111]:
+        - heading "A clearer path to hands-on play" [level=2] [ref=f1e112]: A clearer pathto hands-on play
+        - paragraph [ref=f1e114]: Sprout brings together educational toys across six distinct ways to play, with product details and available options kept easy to compare.
+        - paragraph [ref=f1e115]: "Browse by the activity a child will actually do: construct, experiment, create, solve, read, sort, move, and imagine."
+        - link "Our Approach" [ref=f1e116] [cursor=pointer]:
+          - /url: /about
+    - generic [ref=f1e120]:
+      - generic [ref=f1e121]:
+        - heading "Top picks" [level=2] [ref=f1e123]
+        - link "View All" [ref=f1e124] [cursor=pointer]:
+          - /url: /shop
+      - generic [ref=f1e127]:
+        - generic [ref=f1e307]:
+          - generic [ref=f1e308]:
+            - link [ref=f1e309] [cursor=pointer]:
+              - /url: /product/sticker-wow-activity-pad-set-dinosaur
+              - img "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [ref=f1e310]
+            - button "Quick Add" [active] [ref=f1e312]
+          - link "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur Melissa &amp; Doug Sticker WOW!™ is a whole new way to play with stickers! Let the adorable, collectible Olive the Dinosaur stamp, stamp, stamp its way through 24 pages of fun-filled, prehistoric-them $12.99" [ref=f1e316] [cursor=pointer]:
+            - /url: /product/sticker-wow-activity-pad-set-dinosaur
+            - heading "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [level=3] [ref=f1e317]
+            - paragraph [ref=f1e318]: Melissa &amp; Doug Sticker WOW!™ is a whole new way to play with stickers! Let the adorable, collectible Olive the Dinosaur stamp, stamp, stamp its way through 24 pages of fun-filled, prehistoric-them
+            - generic [ref=f1e319]: $12.99
+        - generic [ref=f1e129]:
+          - generic [ref=f1e323]:
+            - generic [ref=f1e324]:
+              - link [ref=f1e325] [cursor=pointer]:
+                - /url: /product/sticker-wow-mini-activity-pad-and-refill-stickers-4-pack
+                - img "Sticker WOW!™ Mini Activity Pad and Refill Stickers 4-Pack (Dinosaur, Pets, Favorite Things, Surprise Pack 1) - Stamper Not Included" [ref=f1e326]
+              - button "Quick Add" [ref=f1e328]
+            - link "Sticker WOW!™ Mini Activity Pad and Refill Stickers 4-Pack (Dinosaur, Pets, Favorite Things, Surprise Pack 1) - Stamper Not Included The Melissa &amp; Doug Sticker WOW! Refill 4-Pack keeps the creativity going with four themed mini activity pads and 800 total surprise stickers (stamper not included). With so many stickers in one co $21.99" [ref=f1e332] [cursor=pointer]:
+              - /url: /product/sticker-wow-mini-activity-pad-and-refill-stickers-4-pack
+              - heading "Sticker WOW!™ Mini Activity Pad and Refill Stickers 4-Pack (Dinosaur, Pets, Favorite Things, Surprise Pack 1) - Stamper Not Included" [level=3] [ref=f1e333]
+              - paragraph [ref=f1e334]: The Melissa &amp; Doug Sticker WOW! Refill 4-Pack keeps the creativity going with four themed mini activity pads and 800 total surprise stickers (stamper not included). With so many stickers in one co
+              - generic [ref=f1e335]: $21.99
+          - generic [ref=f1e339]:
+            - generic [ref=f1e340]:
+              - link [ref=f1e341] [cursor=pointer]:
+                - /url: /product/princess-role-play-costume-set
+                - img "Princess Costume Role Play Set" [ref=f1e342]
+              - button "Sold Out" [disabled] [ref=f1e344]
+            - link "Princess Costume Role Play Set Little ones can imagine all kinds of adventures in an enchanted world with this Princess Role Play costume set. Your little princess can enjoy hours of pretend play when she's dressed up in this pink $41.99" [ref=f1e348] [cursor=pointer]:
+              - /url: /product/princess-role-play-costume-set
+              - heading "Princess Costume Role Play Set" [level=3] [ref=f1e349]
+              - paragraph [ref=f1e350]: Little ones can imagine all kinds of adventures in an enchanted world with this Princess Role Play costume set. Your little princess can enjoy hours of pretend play when she's dressed up in this pink
+              - generic [ref=f1e351]: $41.99
+          - generic [ref=f1e355]:
+            - generic [ref=f1e356]:
+              - link [ref=f1e357] [cursor=pointer]:
+                - /url: /product/dinosaur-jigsaw-puzzles-in-a-box
+                - img "Wooden Jigsaw Puzzles in a Box - Dinosaurs" [ref=f1e358]
+              - button "Sold Out" [disabled] [ref=f1e360]
+            - link "Wooden Jigsaw Puzzles in a Box - Dinosaurs Dino fans--this prehistoric bundle is for you! Take a trip back in time with the 4-in-1 Puzzles in a Box set, dig deeper with a 24-piece wooden jigsaw, or take on the king of the dinosaurs in a giant $17.99" [ref=f1e364] [cursor=pointer]:
+              - /url: /product/dinosaur-jigsaw-puzzles-in-a-box
+              - heading "Wooden Jigsaw Puzzles in a Box - Dinosaurs" [level=3] [ref=f1e365]
+              - paragraph [ref=f1e366]: Dino fans--this prehistoric bundle is for you! Take a trip back in time with the 4-in-1 Puzzles in a Box set, dig deeper with a 24-piece wooden jigsaw, or take on the king of the dinosaurs in a giant
+              - generic [ref=f1e367]: $17.99
+    - generic [ref=f1e133]:
+      - heading "Why Sprout" [level=2] [ref=f1e135]
+      - generic [ref=f1e136]:
+        - generic [ref=f1e138]:
+          - generic [ref=f1e139]: "01"
+          - heading "Hands-On Variety" [level=3] [ref=f1e144]
+          - paragraph [ref=f1e146]: Explore construction, experiments, creative making, language activities, puzzles, and sensory play in one clearly organized collection.
+        - generic [ref=f1e148]:
+          - generic [ref=f1e149]: "02"
+          - heading "Practical Product Details" [level=3] [ref=f1e154]
+          - paragraph [ref=f1e156]: Published age guidance, materials, included pieces, images, and available options are shown on each product page.
+        - generic [ref=f1e158]:
+          - generic [ref=f1e159]: "03"
+          - heading "Room to Explore" [level=3] [ref=f1e164]
+          - paragraph [ref=f1e166]: Many items support repeat play through building, arranging, storytelling, experimenting, and trying a new solution.
+    - generic [ref=f1e168]:
+      - heading "How the collection works" [level=2] [ref=f1e170]
+      - generic [ref=f1e172]:
+        - generic [ref=f1e177]:
+          - paragraph [ref=f1e178]: The collection focuses on activities children can build, arrange, draw, match, read, sort, and explore directly.
+          - generic [ref=f1e180]:
+            - paragraph [ref=f1e181]: Hands-on first
+            - paragraph [ref=f1e182]: PLAY VALUE
+        - generic [ref=f1e183]:
+          - button "Show Hands-on first" [ref=f1e184]
+          - button "Show Know what is included" [ref=f1e185]
+          - button "Show Organized by how children play" [ref=f1e186]
+          - button "Show Unavailable means unavailable" [ref=f1e187]
+    - generic [ref=f1e190]:
+      - generic [ref=f1e197]:
+        - paragraph [ref=f1e198]: Free Shipping
+        - paragraph [ref=f1e199]: On orders over $50
+      - generic [ref=f1e204]:
+        - paragraph [ref=f1e205]: Open-Ended Play
+        - paragraph [ref=f1e206]: Made for active imaginations
+      - generic [ref=f1e211]:
+        - paragraph [ref=f1e212]: 30-Day Returns
+        - paragraph [ref=f1e213]: For eligible unused items
+      - generic [ref=f1e218]:
+        - paragraph [ref=f1e219]: Real Product Photography
+        - paragraph [ref=f1e220]: Images from each product listing
+    - generic [ref=f1e221]:
+      - heading "Learning guides" [level=2] [ref=f1e223]
+      - generic [ref=f1e224]:
+        - link [ref=f1e226] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=f1e227]:
+            - generic [ref=f1e228]:
+              - img "Ideas for Open-Ended Play" [ref=f1e229]
+              - generic [ref=f1e230]: 6 min
+            - generic [ref=f1e234]:
+              - heading "Ideas for Open-Ended Play" [level=3] [ref=f1e235]
+              - paragraph [ref=f1e236]: Simple ways to invite building, sorting, storytelling, and creative experiments.
+        - link [ref=f1e238] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=f1e239]:
+            - generic [ref=f1e240]:
+              - img "Choosing a STEM Activity by Age" [ref=f1e241]
+              - generic [ref=f1e242]: 8 min
+            - generic [ref=f1e246]:
+              - heading "Choosing a STEM Activity by Age" [level=3] [ref=f1e247]
+              - paragraph [ref=f1e248]: Questions to consider when comparing science and engineering activities.
+        - link [ref=f1e250] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=f1e251]:
+            - generic [ref=f1e252]:
+              - img "Organizing Learning Toys at Home" [ref=f1e253]
+              - generic [ref=f1e254]: 10 min
+            - generic [ref=f1e258]:
+              - heading "Organizing Learning Toys at Home" [level=3] [ref=f1e259]
+              - paragraph [ref=f1e260]: A practical approach to keeping materials visible, accessible, and easy to rotate.
+  - contentinfo [ref=f1e261]:
+    - generic [ref=f1e263]:
+      - generic [ref=f1e264]:
+        - link "Sprout" [ref=f1e265] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f1e266]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f1e267]:
+        - heading "Shop" [level=4] [ref=f1e268]
+        - list [ref=f1e269]:
+          - listitem [ref=f1e270]:
+            - link "All Products" [ref=f1e271] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f1e272]:
+            - link "STEM & Science" [ref=f1e273] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f1e274]:
+            - link "Puzzles & Logic" [ref=f1e275] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f1e276]:
+        - heading "Support" [level=4] [ref=f1e277]
+        - list [ref=f1e278]:
+          - listitem [ref=f1e279]:
+            - link "About Sprout" [ref=f1e280] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f1e281]:
+            - link "Shipping" [ref=f1e282] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f1e283]:
+            - link "Returns" [ref=f1e284] [cursor=pointer]:
+              - /url: /returns
+      - generic [ref=f1e285]:
+        - heading "Legal" [level=4] [ref=f1e286]
+        - list [ref=f1e287]:
+          - listitem [ref=f1e288]:
+            - link "Privacy Policy" [ref=f1e289] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f1e290]:
+            - link "Refund Policy" [ref=f1e291] [cursor=pointer]:
+              - /url: /refund
+          - listitem [ref=f1e292]:
+            - link "Terms of Service" [ref=f1e293] [cursor=pointer]:
+              - /url: /terms
+    - generic [ref=f1e296]:
+      - paragraph [ref=f1e297]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f1e298]:
+        - generic [ref=f1e299]: Visa
+        - generic [ref=f1e300]: Mastercard
+        - generic [ref=f1e301]: Amex
+        - generic [ref=f1e302]: PayPal
+        - generic [ref=f1e303]: Apple Pay
+  - generic [ref=f1e372]:
+    - generic [ref=f1e373]:
+      - heading "YOUR CART (1)" [level=2] [ref=f1e374]
+      - button [ref=f1e375]
+    - generic [ref=f1e381]:
+      - img "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [ref=f1e382]
+      - generic [ref=f1e383]:
+        - heading "Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur" [level=3] [ref=f1e384]
+        - paragraph [ref=f1e385]: Default Title
+        - generic [ref=f1e386]:
+          - generic [ref=f1e387]:
+            - button [ref=f1e388]
+            - generic [ref=f1e390]: "1"
+            - button [ref=f1e391]
+          - generic [ref=f1e393]: $12.99
+        - button "Remove" [ref=f1e394]
+    - generic [ref=f1e398]:
+      - generic [ref=f1e399]:
+        - generic [ref=f1e400]: Subtotal
+        - generic [ref=f1e401]: $12.99
+      - paragraph [ref=f1e402]: Shipping and taxes calculated at checkout
+      - link "Checkout" [ref=f1e403] [cursor=pointer]:
+        - /url: /checkout
+      - button "Continue Shopping" [ref=f1e404]
+  - generic [ref=f1e405]: Added Sticker WOW!™ Activity Pad & Sticker Stamper - Dinosaur to cart
+  - alert [ref=f1e304]

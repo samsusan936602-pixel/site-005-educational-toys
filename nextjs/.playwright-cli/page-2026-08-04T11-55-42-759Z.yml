@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "Sprout" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e8]:
+        - link "STEM" [ref=e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Reading" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=reading
+        - link "Sensory" [ref=e14] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=e15] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e16] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=e18]
+  - main [ref=e22]:
+    - main [ref=e23]:
+      - generic [ref=e24]:
+        - paragraph [ref=e25]: Customer care
+        - heading "Contact Sprout" [level=1] [ref=e26]
+        - paragraph [ref=e27]: We are here to help with orders, delivery questions, returns, and product-safety concerns.
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - paragraph [ref=e30]: Support email
+          - heading "Email our team" [level=2] [ref=e31]
+          - paragraph [ref=e32]: Include your order reference when you are asking about an existing order. Please do not send payment credentials or unnecessary information about a child.
+          - link "support@vinhtrade.com" [ref=e33] [cursor=pointer]:
+            - /url: mailto:support@vinhtrade.com
+        - generic [ref=e34]:
+          - paragraph [ref=e35]: Business information
+          - heading "VINH TRADE LLC" [level=2] [ref=e36]
+          - generic [ref=e37]: 406 South Jordan Pkwy Suite 338South Jordan, UT 84095United States
+          - paragraph [ref=e38]: This is our business correspondence address. Return destinations are provided only after a return is authorized.
+      - generic [ref=e39]:
+        - text: For policy-specific guidance, see our
+        - link "Shipping" [ref=e40] [cursor=pointer]:
+          - /url: /shipping
+        - text: ","
+        - link "Returns & Refunds" [ref=e41] [cursor=pointer]:
+          - /url: /returns
+        - text: ", and"
+        - link "Product Safety & Recalls" [ref=e42] [cursor=pointer]:
+          - /url: /product-safety
+        - text: pages.
+  - contentinfo [ref=e43]:
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - link "Sprout" [ref=e47] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e48]: Hands-on learning toys, organized by how children play.
+        - paragraph [ref=e49]: Operated by VINH TRADE LLC
+        - link "Contact support" [ref=e50] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e51]:
+        - heading "Shop" [level=4] [ref=e52]
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "All Products" [ref=e55] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=e56]:
+            - link "STEM & Science" [ref=e57] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=e58]:
+            - link "Puzzles & Logic" [ref=e59] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=e60]:
+        - heading "Support" [level=4] [ref=e61]
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - link "About Sprout" [ref=e64] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e65]:
+            - link "Contact Us" [ref=e66] [cursor=pointer]:
+              - /url: /contact
+          - listitem [ref=e67]:
+            - link "Shipping" [ref=e68] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=e69]:
+            - link "Returns & Refunds" [ref=e70] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=e71]:
+            - link "Product Safety & Recalls" [ref=e72] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=e73]:
+        - heading "Legal" [level=4] [ref=e74]
+        - list [ref=e75]:
+          - listitem [ref=e76]:
+            - link "Privacy Policy" [ref=e77] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=e78]:
+            - link "Terms of Service" [ref=e79] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e80]:
+            - link "Accessibility" [ref=e81] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=e84]:
+      - paragraph [ref=e85]: © 2026 Sprout. All rights reserved.
+      - generic [ref=e86]:
+        - generic [ref=e87]: Visa
+        - generic [ref=e88]: Mastercard
+        - generic [ref=e89]: Amex
+        - generic [ref=e90]: PayPal
+        - generic [ref=e91]: Apple Pay
+  - alert [ref=e92]

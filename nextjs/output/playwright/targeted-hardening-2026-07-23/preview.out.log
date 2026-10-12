@@ -1,0 +1,4 @@
+
+> sprout-educational-toys@1.0.0 start
+> next start -p 3012 -H 0.0.0.0
+

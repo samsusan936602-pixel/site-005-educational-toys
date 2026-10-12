@@ -1,0 +1,151 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f2e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f2e4]:
+    - generic [ref=f2e6]:
+      - link "Sprout" [ref=f2e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f2e8]:
+        - link "STEM" [ref=f2e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=f2e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=f2e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=f2e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=f2e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=f2e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=f2e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=f2e17]
+  - main [ref=f2e21]:
+    - generic [ref=f2e22]:
+      - generic [ref=f2e23]:
+        - paragraph [ref=f2e24]: Legal
+        - heading "Privacy Policy" [level=1] [ref=f2e25]
+        - paragraph [ref=f2e26]: This policy explains what information the Sprout storefront handles, why it is used, where routine disclosures can occur, and the choices available to visitors.
+        - paragraph [ref=f2e27]: "Last updated: July 23, 2026"
+      - generic [ref=f2e28]:
+        - navigation "Policies" [ref=f2e29]:
+          - paragraph [ref=f2e30]: Policy directory
+          - list [ref=f2e31]:
+            - listitem [ref=f2e32]:
+              - link "Shipping" [ref=f2e33] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f2e34]:
+              - link "Returns & Refunds" [ref=f2e35] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f2e36]:
+              - link "Product Safety & Recalls" [ref=f2e37] [cursor=pointer]:
+                - /url: /product-safety
+            - listitem [ref=f2e38]:
+              - link "Privacy Policy" [ref=f2e39] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f2e40]:
+              - link "Terms of Service" [ref=f2e41] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f2e42]:
+              - link "Accessibility" [ref=f2e43] [cursor=pointer]:
+                - /url: /accessibility
+        - article [ref=f2e44]:
+          - generic [ref=f2e45]:
+            - heading "1. Scope and adult audience" [level=2] [ref=f2e46]
+            - paragraph [ref=f2e47]: This policy applies to information handled through the Sprout storefront, including browsing, cart, checkout, and order-related interactions. Checkout is intended for adults. Sprout does not ask children to submit personal information or place orders.
+          - generic [ref=f2e48]:
+            - heading "2. Information you provide" [level=2] [ref=f2e49]
+            - paragraph [ref=f2e50]: Checkout may collect a name, email address, delivery address, and the products and quantities in an order. If you report a delivery, return, or product-safety issue, the report may also include an order reference, photographs, product identifiers, and the details you choose to provide.
+            - paragraph [ref=f2e51]: Do not submit information about a child when adult contact and delivery details are sufficient.
+          - generic [ref=f2e52]:
+            - heading "3. Device information and browser storage" [level=2] [ref=f2e53]
+            - paragraph [ref=f2e54]: Like most websites, requests can include technical information such as an IP address, browser type, device type, requested page, referral information, and request time. Hosting and security infrastructure may process this information in routine server logs.
+            - paragraph [ref=f2e55]: Cart contents are stored in local browser storage. A limited order summary may be stored in session storage so the confirmation page can display the order reference, item count, and totals in the same browser session. Clearing site data can remove this information.
+          - generic [ref=f2e56]:
+            - heading "4. How information is used" [level=2] [ref=f2e57]
+            - paragraph [ref=f2e58]: "Information may be used to:"
+            - list [ref=f2e59]:
+              - listitem [ref=f2e60]: display and preserve a cart on the visitor's device;
+              - listitem [ref=f2e61]: validate delivery details, product availability, and totals;
+              - listitem [ref=f2e62]: prepare, fulfill, and support an order;
+              - listitem [ref=f2e63]: detect malformed, abusive, or security-threatening requests;
+              - listitem [ref=f2e64]: handle returns, delivery issues, and product-safety reports; and
+              - listitem [ref=f2e65]: meet recordkeeping and legal obligations that apply to a transaction.
+          - generic [ref=f2e66]:
+            - heading "5. Service providers and routine disclosures" [level=2] [ref=f2e67]
+            - paragraph [ref=f2e68]: Information may be processed by infrastructure providers that host, secure, or deliver the storefront and by operational providers needed to complete a transaction, delivery, return, or legal request. Each provider may process data under its own terms and privacy notice.
+            - paragraph [ref=f2e69]: Product imagery is delivered from Shopify's content delivery network, and editorial imagery may be delivered from Unsplash. When a browser requests those files, the image host can receive standard request information such as the IP address, browser details, referring page, and request time.
+            - paragraph [ref=f2e70]: Sprout does not use checkout information for the sale of personal information or for cross-context behavioral advertising. Information may still be disclosed when required by law, to protect people or the storefront, or as part of a lawful business transfer.
+          - generic [ref=f2e71]:
+            - heading "6. Retention" [level=2] [ref=f2e72]
+            - paragraph [ref=f2e73]: Information is retained only for as long as reasonably needed for the purpose for which it was handled, including transaction support, security, recordkeeping, dispute resolution, and applicable legal obligations. Browser-stored cart and session data remain subject to the visitor's browser settings and controls.
+          - generic [ref=f2e74]:
+            - heading "7. Security" [level=2] [ref=f2e75]
+            - paragraph [ref=f2e76]: Reasonable administrative and technical safeguards are used to reduce the risk of unauthorized access, loss, alteration, or misuse. No online system or transmission method can be guaranteed completely secure, so only information necessary for the interaction should be submitted.
+          - generic [ref=f2e77]:
+            - heading "8. Your choices and privacy rights" [level=2] [ref=f2e78]
+            - paragraph [ref=f2e79]: Browser controls can clear local storage, session storage, and other site data. Depending on location and applicable law, a person may also have rights to request access, correction, deletion, or a copy of certain personal information, subject to identity verification and legal exceptions.
+            - paragraph [ref=f2e80]: A privacy request should identify the relevant email address and order reference without including payment credentials or unnecessary information about a child.
+          - generic [ref=f2e81]:
+            - heading "9. Children’s privacy" [level=2] [ref=f2e82]
+            - paragraph [ref=f2e83]: The products are designed for families, but the storefront and checkout are directed to adult purchasers and are not designed to collect personal information from children under 13. If a child has submitted personal information, an adult should request its review and deletion.
+          - generic [ref=f2e84]:
+            - heading "10. Changes to this policy" [level=2] [ref=f2e85]
+            - paragraph [ref=f2e86]: Material revisions will be reflected on this page, and the date at the top will be updated. The version shown when an order is placed governs that transaction unless applicable law requires otherwise.
+  - contentinfo [ref=f2e87]:
+    - generic [ref=f2e89]:
+      - generic [ref=f2e90]:
+        - link "Sprout" [ref=f2e91] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f2e92]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f2e93]:
+        - heading "Shop" [level=4] [ref=f2e94]
+        - list [ref=f2e95]:
+          - listitem [ref=f2e96]:
+            - link "All Products" [ref=f2e97] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f2e98]:
+            - link "STEM & Science" [ref=f2e99] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f2e100]:
+            - link "Puzzles & Logic" [ref=f2e101] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f2e102]:
+        - heading "Support" [level=4] [ref=f2e103]
+        - list [ref=f2e104]:
+          - listitem [ref=f2e105]:
+            - link "About Sprout" [ref=f2e106] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f2e107]:
+            - link "Shipping" [ref=f2e108] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=f2e109]:
+            - link "Returns & Refunds" [ref=f2e110] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=f2e111]:
+            - link "Product Safety & Recalls" [ref=f2e112] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=f2e113]:
+        - heading "Legal" [level=4] [ref=f2e114]
+        - list [ref=f2e115]:
+          - listitem [ref=f2e116]:
+            - link "Privacy Policy" [ref=f2e117] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f2e118]:
+            - link "Terms of Service" [ref=f2e119] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f2e120]:
+            - link "Accessibility" [ref=f2e121] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=f2e124]:
+      - paragraph [ref=f2e125]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f2e126]:
+        - generic [ref=f2e127]: Visa
+        - generic [ref=f2e128]: Mastercard
+        - generic [ref=f2e129]: Amex
+        - generic [ref=f2e130]: PayPal
+        - generic [ref=f2e131]: Apple Pay
+  - alert [ref=f2e132]

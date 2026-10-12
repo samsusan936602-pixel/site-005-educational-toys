@@ -1,0 +1,224 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=e4]:
+    - generic [ref=e6]:
+      - link "Sprout" [ref=e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e8]:
+        - link "STEM" [ref=e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=e17]
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - img "Children playing with educational toys" [ref=e24]
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: HANDS-ON PLAY · CURIOUS MINDS
+        - heading "Growing curious minds" [level=1] [ref=e30]:
+          - generic [ref=e31]: Growing
+          - generic [ref=e32]: curious minds
+        - paragraph [ref=e33]: Explore building sets, puzzles, art materials, language activities, and sensory toys selected for active, hands-on play.
+        - generic [ref=e34]:
+          - link "Shop Toys" [ref=e35] [cursor=pointer]:
+            - /url: /shop
+          - link "Our Approach" [ref=e38] [cursor=pointer]:
+            - /url: /about
+    - generic [ref=e39]:
+      - generic [ref=e41]:
+        - heading "Browse by category" [level=2] [ref=e43]
+        - generic [ref=e44]:
+          - button "Scroll categories backward" [ref=e45]
+          - button "Scroll categories forward" [ref=e47]
+      - generic [ref=e49]:
+        - link [ref=e50] [cursor=pointer]:
+          - /url: /shop?cat=stem
+          - generic [ref=e52]:
+            - img "STEM & Science" [ref=e53]
+            - generic [ref=e55]:
+              - heading "STEM & Science" [level=3] [ref=e58]
+              - paragraph [ref=e59]: Hands-on experiments
+        - link [ref=e60] [cursor=pointer]:
+          - /url: /shop?cat=building
+          - generic [ref=e62]:
+            - img "Building" [ref=e63]
+            - generic [ref=e65]:
+              - heading "Building" [level=3] [ref=e69]
+              - paragraph [ref=e70]: Blocks & construction
+        - link [ref=e71] [cursor=pointer]:
+          - /url: /shop?cat=arts
+          - generic [ref=e73]:
+            - img "Arts & Crafts" [ref=e74]
+            - generic [ref=e76]:
+              - heading "Arts & Crafts" [level=3] [ref=e83]
+              - paragraph [ref=e84]: Creative making
+        - link [ref=e85] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+          - generic [ref=e87]:
+            - img "Puzzles" [ref=e88]
+            - generic [ref=e90]:
+              - heading "Puzzles" [level=3] [ref=e93]
+              - paragraph [ref=e94]: Logic & problem-solving
+        - link [ref=e95] [cursor=pointer]:
+          - /url: /shop?cat=reading
+          - generic [ref=e97]:
+            - img "Reading" [ref=e98]
+            - generic [ref=e100]:
+              - heading "Reading" [level=3] [ref=e103]
+              - paragraph [ref=e104]: Letters & language
+        - link [ref=e105] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+          - generic [ref=e107]:
+            - img "Sensory" [ref=e108]
+            - generic [ref=e110]:
+              - heading "Sensory" [level=3] [ref=e114]
+              - paragraph [ref=e115]: Motor skills
+    - generic [ref=e116]:
+      - img "Children learning together" [ref=e118]
+      - generic [ref=e122]:
+        - heading "A clearer path to hands-on play" [level=2] [ref=e123]: A clearer pathto hands-on play
+        - paragraph [ref=e125]: Sprout brings together educational toys across six distinct ways to play, with product details and available options kept easy to compare.
+        - paragraph [ref=e126]: "Browse by the activity a child will actually do: construct, experiment, create, solve, read, sort, move, and imagine."
+        - link "Our Approach" [ref=e127] [cursor=pointer]:
+          - /url: /about
+    - generic [ref=e132]:
+      - heading "Top picks" [level=2] [ref=e134]
+      - link "View All" [ref=e135] [cursor=pointer]:
+        - /url: /shop
+    - generic [ref=e144]:
+      - heading "Why Sprout" [level=2] [ref=e146]
+      - generic [ref=e147]:
+        - generic [ref=e149]:
+          - generic [ref=e150]: "01"
+          - heading "Hands-On Variety" [level=3] [ref=e155]
+          - paragraph [ref=e157]: Explore construction, experiments, creative making, language activities, puzzles, and sensory play in one clearly organized collection.
+        - generic [ref=e159]:
+          - generic [ref=e160]: "02"
+          - heading "Practical Product Details" [level=3] [ref=e165]
+          - paragraph [ref=e167]: Published age guidance, materials, included pieces, images, and available options are shown on each product page.
+        - generic [ref=e169]:
+          - generic [ref=e170]: "03"
+          - heading "Room to Explore" [level=3] [ref=e175]
+          - paragraph [ref=e177]: Many items support repeat play through building, arranging, storytelling, experimenting, and trying a new solution.
+    - generic [ref=e179]:
+      - heading "How the collection works" [level=2] [ref=e181]
+      - generic [ref=e183]:
+        - generic [ref=e188]:
+          - paragraph [ref=e189]: The collection focuses on activities children can build, arrange, draw, match, read, sort, and explore directly.
+          - generic [ref=e191]:
+            - paragraph [ref=e192]: Hands-on first
+            - paragraph [ref=e193]: PLAY VALUE
+        - generic [ref=e194]:
+          - button "Show Hands-on first" [ref=e195]
+          - button "Show Know what is included" [ref=e196]
+          - button "Show Organized by how children play" [ref=e197]
+          - button "Show Unavailable means unavailable" [ref=e198]
+    - generic [ref=e201]:
+      - generic [ref=e208]:
+        - paragraph [ref=e209]: Free Shipping
+        - paragraph [ref=e210]: On orders over $50
+      - generic [ref=e215]:
+        - paragraph [ref=e216]: Open-Ended Play
+        - paragraph [ref=e217]: Made for active imaginations
+      - generic [ref=e222]:
+        - paragraph [ref=e223]: 30-Day Returns
+        - paragraph [ref=e224]: For eligible unused items
+      - generic [ref=e229]:
+        - paragraph [ref=e230]: Real Product Photography
+        - paragraph [ref=e231]: Images from each product listing
+    - generic [ref=e232]:
+      - heading "Learning guides" [level=2] [ref=e234]
+      - generic [ref=e235]:
+        - link [ref=e237] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=e238]:
+            - generic [ref=e239]:
+              - img "Ideas for Open-Ended Play" [ref=e240]
+              - generic [ref=e241]: 6 min
+            - generic [ref=e245]:
+              - heading "Ideas for Open-Ended Play" [level=3] [ref=e246]
+              - paragraph [ref=e247]: Simple ways to invite building, sorting, storytelling, and creative experiments.
+        - link [ref=e249] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=e250]:
+            - generic [ref=e251]:
+              - img "Choosing a STEM Activity by Age" [ref=e252]
+              - generic [ref=e253]: 8 min
+            - generic [ref=e257]:
+              - heading "Choosing a STEM Activity by Age" [level=3] [ref=e258]
+              - paragraph [ref=e259]: Questions to consider when comparing science and engineering activities.
+        - link [ref=e261] [cursor=pointer]:
+          - /url: /about
+          - generic [ref=e262]:
+            - generic [ref=e263]:
+              - img "Organizing Learning Toys at Home" [ref=e264]
+              - generic [ref=e265]: 10 min
+            - generic [ref=e269]:
+              - heading "Organizing Learning Toys at Home" [level=3] [ref=e270]
+              - paragraph [ref=e271]: A practical approach to keeping materials visible, accessible, and easy to rotate.
+  - contentinfo [ref=e272]:
+    - generic [ref=e274]:
+      - generic [ref=e275]:
+        - link "Sprout" [ref=e276] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=e277]: Hands-on learning toys, organized by how children play.
+      - generic [ref=e278]:
+        - heading "Shop" [level=4] [ref=e279]
+        - list [ref=e280]:
+          - listitem [ref=e281]:
+            - link "All Products" [ref=e282] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=e283]:
+            - link "STEM & Science" [ref=e284] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=e285]:
+            - link "Puzzles & Logic" [ref=e286] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=e287]:
+        - heading "Support" [level=4] [ref=e288]
+        - list [ref=e289]:
+          - listitem [ref=e290]:
+            - link "About Sprout" [ref=e291] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e292]:
+            - link "Shipping" [ref=e293] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=e294]:
+            - link "Returns & Refunds" [ref=e295] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=e296]:
+            - link "Product Safety & Recalls" [ref=e297] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=e298]:
+        - heading "Legal" [level=4] [ref=e299]
+        - list [ref=e300]:
+          - listitem [ref=e301]:
+            - link "Privacy Policy" [ref=e302] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=e303]:
+            - link "Terms of Service" [ref=e304] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=e305]:
+            - link "Accessibility" [ref=e306] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=e309]:
+      - paragraph [ref=e310]: © 2026 Sprout. All rights reserved.
+      - generic [ref=e311]:
+        - generic [ref=e312]: Visa
+        - generic [ref=e313]: Mastercard
+        - generic [ref=e314]: Amex
+        - generic [ref=e315]: PayPal
+        - generic [ref=e316]: Apple Pay

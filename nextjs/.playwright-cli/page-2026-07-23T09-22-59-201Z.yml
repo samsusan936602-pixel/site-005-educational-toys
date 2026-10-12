@@ -1,0 +1,80 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f4e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f4e4]:
+    - generic [ref=f4e6]:
+      - link "Sprout" [ref=f4e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f4e8]:
+        - link "STEM" [ref=f4e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=f4e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=f4e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=f4e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=f4e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=f4e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=f4e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=f4e17]
+  - main [ref=f4e21]:
+    - generic [ref=f4e22]: Loading...
+  - contentinfo [ref=f4e23]:
+    - generic [ref=f4e25]:
+      - generic [ref=f4e26]:
+        - link "Sprout" [ref=f4e27] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f4e28]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f4e29]:
+        - heading "Shop" [level=4] [ref=f4e30]
+        - list [ref=f4e31]:
+          - listitem [ref=f4e32]:
+            - link "All Products" [ref=f4e33] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f4e34]:
+            - link "STEM & Science" [ref=f4e35] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f4e36]:
+            - link "Puzzles & Logic" [ref=f4e37] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f4e38]:
+        - heading "Support" [level=4] [ref=f4e39]
+        - list [ref=f4e40]:
+          - listitem [ref=f4e41]:
+            - link "About Sprout" [ref=f4e42] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f4e43]:
+            - link "Shipping" [ref=f4e44] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=f4e45]:
+            - link "Returns & Refunds" [ref=f4e46] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=f4e47]:
+            - link "Product Safety & Recalls" [ref=f4e48] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=f4e49]:
+        - heading "Legal" [level=4] [ref=f4e50]
+        - list [ref=f4e51]:
+          - listitem [ref=f4e52]:
+            - link "Privacy Policy" [ref=f4e53] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f4e54]:
+            - link "Terms of Service" [ref=f4e55] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f4e56]:
+            - link "Accessibility" [ref=f4e57] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=f4e60]:
+      - paragraph [ref=f4e61]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f4e62]:
+        - generic [ref=f4e63]: Visa
+        - generic [ref=f4e64]: Mastercard
+        - generic [ref=f4e65]: Amex
+        - generic [ref=f4e66]: PayPal
+        - generic [ref=f4e67]: Apple Pay

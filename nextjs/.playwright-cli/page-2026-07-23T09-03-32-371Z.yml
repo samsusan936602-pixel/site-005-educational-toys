@@ -1,0 +1,133 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - text: FREE SHIPPING on orders over $50 —
+    - link "Shop Now" [ref=f3e3] [cursor=pointer]:
+      - /url: /shop
+  - banner [ref=f3e4]:
+    - generic [ref=f3e6]:
+      - link "Sprout" [ref=f3e7] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f3e8]:
+        - link "STEM" [ref=f3e9] [cursor=pointer]:
+          - /url: /shop?cat=stem
+        - link "Building" [ref=f3e10] [cursor=pointer]:
+          - /url: /shop?cat=building
+        - link "Arts" [ref=f3e11] [cursor=pointer]:
+          - /url: /shop?cat=arts
+        - link "Puzzles" [ref=f3e12] [cursor=pointer]:
+          - /url: /shop?cat=puzzles
+        - link "Sensory" [ref=f3e13] [cursor=pointer]:
+          - /url: /shop?cat=sensory
+        - link "Shop All" [ref=f3e14] [cursor=pointer]:
+          - /url: /shop
+        - link "About" [ref=f3e15] [cursor=pointer]:
+          - /url: /about
+      - button "Open cart, 0 items" [ref=f3e17]
+  - main [ref=f3e21]:
+    - generic [ref=f3e22]:
+      - generic [ref=f3e23]:
+        - paragraph [ref=f3e24]: Legal
+        - heading "Accessibility" [level=1] [ref=f3e25]
+        - paragraph [ref=f3e26]: Sprout’s goal is a storefront that people can browse, understand, and operate across different devices and assistive technologies.
+        - paragraph [ref=f3e27]: "Last updated: July 23, 2026"
+      - generic [ref=f3e28]:
+        - navigation "Policies" [ref=f3e29]:
+          - paragraph [ref=f3e30]: Policy directory
+          - list [ref=f3e31]:
+            - listitem [ref=f3e32]:
+              - link "Shipping" [ref=f3e33] [cursor=pointer]:
+                - /url: /shipping
+            - listitem [ref=f3e34]:
+              - link "Returns & Refunds" [ref=f3e35] [cursor=pointer]:
+                - /url: /returns
+            - listitem [ref=f3e36]:
+              - link "Product Safety & Recalls" [ref=f3e37] [cursor=pointer]:
+                - /url: /product-safety
+            - listitem [ref=f3e38]:
+              - link "Privacy Policy" [ref=f3e39] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=f3e40]:
+              - link "Terms of Service" [ref=f3e41] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=f3e42]:
+              - link "Accessibility" [ref=f3e43] [cursor=pointer]:
+                - /url: /accessibility
+        - article [ref=f3e44]:
+          - generic [ref=f3e45]:
+            - heading "1. Our approach" [level=2] [ref=f3e46]
+            - paragraph [ref=f3e47]: Accessibility is treated as an ongoing part of design, content, and engineering work. The storefront is reviewed as features, products, browsers, and assistive technologies change. This statement describes the approach and does not certify conformance to a particular technical standard.
+          - generic [ref=f3e48]:
+            - heading "2. Storefront practices" [level=2] [ref=f3e49]
+            - paragraph [ref=f3e50]: "Work on the storefront includes attention to:"
+            - list [ref=f3e51]:
+              - listitem [ref=f3e52]: semantic headings, landmarks, lists, labels, and links;
+              - listitem [ref=f3e53]: keyboard operation and visible focus indicators;
+              - listitem [ref=f3e54]: text alternatives for meaningful images;
+              - listitem [ref=f3e55]: color contrast and information that does not rely on color alone;
+              - listitem [ref=f3e56]: responsive layouts that support browser zoom and smaller screens;
+              - listitem [ref=f3e57]: clear form instructions and identifiable validation messages; and
+              - listitem [ref=f3e58]: reduced motion when a device requests reduced-motion preferences.
+          - generic [ref=f3e59]:
+            - heading "3. Browsers and assistive technology" [level=2] [ref=f3e60]
+            - paragraph [ref=f3e61]: For the most reliable experience, use a current browser and keep assistive technology updated when practical. Browser zoom, text scaling, high-contrast settings, voice control, and screen readers can vary by device and browser combination.
+          - generic [ref=f3e62]:
+            - heading "4. Third-party content" [level=2] [ref=f3e63]
+            - paragraph [ref=f3e64]: Some product imagery and linked resources are delivered or maintained by third parties. Sprout works to provide an accessible path through its own storefront but cannot directly control every external page or service.
+          - generic [ref=f3e65]:
+            - heading "5. Accessibility requests" [level=2] [ref=f3e66]
+            - paragraph [ref=f3e67]: An accessibility request should identify the page or product, the browser and device used, the assistive technology involved when relevant, and a short description of the barrier. Do not include passwords, payment credentials, or unnecessary sensitive information.
+            - paragraph [ref=f3e68]: When an accessible format or reasonable adjustment is required for an order-related interaction, include the order reference but not personal information about a child.
+  - contentinfo [ref=f3e69]:
+    - generic [ref=f3e71]:
+      - generic [ref=f3e72]:
+        - link "Sprout" [ref=f3e73] [cursor=pointer]:
+          - /url: /
+        - paragraph [ref=f3e74]: Hands-on learning toys, organized by how children play.
+      - generic [ref=f3e75]:
+        - heading "Shop" [level=4] [ref=f3e76]
+        - list [ref=f3e77]:
+          - listitem [ref=f3e78]:
+            - link "All Products" [ref=f3e79] [cursor=pointer]:
+              - /url: /shop
+          - listitem [ref=f3e80]:
+            - link "STEM & Science" [ref=f3e81] [cursor=pointer]:
+              - /url: /shop?cat=stem
+          - listitem [ref=f3e82]:
+            - link "Puzzles & Logic" [ref=f3e83] [cursor=pointer]:
+              - /url: /shop?cat=puzzles
+      - generic [ref=f3e84]:
+        - heading "Support" [level=4] [ref=f3e85]
+        - list [ref=f3e86]:
+          - listitem [ref=f3e87]:
+            - link "About Sprout" [ref=f3e88] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=f3e89]:
+            - link "Shipping" [ref=f3e90] [cursor=pointer]:
+              - /url: /shipping
+          - listitem [ref=f3e91]:
+            - link "Returns & Refunds" [ref=f3e92] [cursor=pointer]:
+              - /url: /returns
+          - listitem [ref=f3e93]:
+            - link "Product Safety & Recalls" [ref=f3e94] [cursor=pointer]:
+              - /url: /product-safety
+      - generic [ref=f3e95]:
+        - heading "Legal" [level=4] [ref=f3e96]
+        - list [ref=f3e97]:
+          - listitem [ref=f3e98]:
+            - link "Privacy Policy" [ref=f3e99] [cursor=pointer]:
+              - /url: /privacy
+          - listitem [ref=f3e100]:
+            - link "Terms of Service" [ref=f3e101] [cursor=pointer]:
+              - /url: /terms
+          - listitem [ref=f3e102]:
+            - link "Accessibility" [ref=f3e103] [cursor=pointer]:
+              - /url: /accessibility
+    - generic [ref=f3e106]:
+      - paragraph [ref=f3e107]: © 2026 Sprout. All rights reserved.
+      - generic [ref=f3e108]:
+        - generic [ref=f3e109]: Visa
+        - generic [ref=f3e110]: Mastercard
+        - generic [ref=f3e111]: Amex
+        - generic [ref=f3e112]: PayPal
+        - generic [ref=f3e113]: Apple Pay
+  - alert [ref=f3e114]
